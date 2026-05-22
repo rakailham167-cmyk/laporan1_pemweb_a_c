@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; line-height: 1.6; }
+header { background: #8e44ad; color: white; padding: 15px; text-align: center; }
+nav a { color: white; text-decoration: none; padding: 8px; border: 1px solid white; border-radius: 5px; }
+nav a.active { background: white; color: #8e44ad; }
+main { padding: 30px; }
+.styled-table { border-collapse: collapse; margin: 25px 0; font-size: 0.9em; width: 100%; border: 2px solid #8e44ad; }
+.styled-table thead tr { background-color: #8e44ad; color: #ffffff; text-align: center; }
+.styled-table th, .styled-table td { padding: 15px 20px; border: 1px solid #ddd; }

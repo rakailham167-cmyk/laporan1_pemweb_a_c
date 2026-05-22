@@ -1,0 +1,4 @@
+body { background: linear-gradient(135deg, #1a1a1a 0%, #2c3e50 100%); }
+.card { border-radius: 15px; }
+.btn-warning:hover { transform: translateY(-2px); transition: 0.3s; }
+.nav-link:hover { color: #f1c40f !important; }

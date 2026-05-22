@@ -1,0 +1,11 @@
+body { background-color: #f0f2f5; font-family: 'Verdana'; }
+header { background: #27ae60; color: white; padding: 20px; text-align: center; }
+nav a { color: #d1f2eb; text-decoration: none; padding: 10px; }
+nav a.active { color: white; font-weight: bold; text-decoration: underline; }
+main { display: flex; justify-content: center; padding: 40px; }
+.reg-form { background: white; padding: 25px; border-radius: 10px; width: 100%; max-width: 600px; border-top: 5px solid #27ae60; }
+fieldset { border: none; }
+legend { font-size: 1.5em; color: #27ae60; margin-bottom: 20px; }
+.form-group { margin-bottom: 15px; }
+input[type="text"], select { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+button { background: #27ae60; color: white; border: none; padding: 12px 20px; border-radius: 5px; cursor: pointer; width: 100%; }
